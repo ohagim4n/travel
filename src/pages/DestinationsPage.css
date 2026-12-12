@@ -1,0 +1,106 @@
+.destinations-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 960px) {
+  .destinations-controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.destinations-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+.destinations-search__icon {
+  position: absolute;
+  left: 0.95rem;
+  color: var(--color-grey);
+  pointer-events: none;
+}
+
+.destinations-search__input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.65rem 2.5rem 0.65rem 2.75rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-alt);
+  font-size: 0.9375rem;
+  color: var(--color-black);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.destinations-search__input:focus {
+  outline: none;
+  border-color: var(--color-black);
+  background-color: var(--color-white);
+}
+
+.destinations-search__clear {
+  position: absolute;
+  right: 0.6rem;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-grey);
+}
+
+.destinations-search__clear:hover {
+  color: var(--color-black);
+}
+
+.destinations-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.destinations-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.destinations-reset-link {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: var(--color-black);
+}
+
+.destinations-empty {
+  text-align: center;
+  padding: clamp(3rem, 6vw, 5rem) 1.5rem;
+  background-color: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+}
+
+.destinations-empty__title {
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  margin-bottom: 0.65rem;
+}
+
+.destinations-empty__desc {
+  font-size: 0.9375rem;
+  color: var(--color-grey);
+  max-width: 44ch;
+  margin-inline: auto;
+  margin-bottom: 1.75rem;
+}

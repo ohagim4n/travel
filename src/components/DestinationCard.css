@@ -1,0 +1,116 @@
+.destination-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition-base), box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+  border-color: var(--color-mid-grey);
+}
+
+.destination-card__media-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+}
+
+.destination-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.destination-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.destination-card:hover .destination-card__img {
+  transform: scale(1.05);
+}
+
+.destination-card__badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--color-black);
+  padding: 0.32rem 0.75rem;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  backdrop-filter: blur(6px);
+}
+
+.destination-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.35rem 1.35rem 1.25rem;
+}
+
+.destination-card__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-grey);
+  margin-bottom: 0.45rem;
+}
+
+.destination-card__title {
+  font-size: clamp(1.45rem, 2vw, 1.75rem);
+  margin-bottom: 0.55rem;
+}
+
+.destination-card__desc {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--color-dark-grey);
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.destination-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-surface);
+}
+
+.destination-card__season {
+  font-size: 0.75rem;
+  color: var(--color-grey);
+}
+
+.destination-card__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-black);
+  transition: gap var(--transition-fast);
+}
+
+.destination-card:hover .destination-card__action {
+  gap: 0.5rem;
+}
